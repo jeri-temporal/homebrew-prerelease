@@ -1,5 +1,5 @@
 class TemporalCloudAlpha < Formula
-  desc "alpha (development) releases of temporalio/cloud-cli. May not fully function without special allowlisting"
+  desc "Alpha (development) releases of temporalio/cloud-cli"
   homepage "https://github.com/temporalio/cloud-cli-alpha"
 
   url "https://github.com/temporalio/cloud-cli-alpha/archive/refs/tags/v0.0.1.tar.gz"
@@ -10,9 +10,6 @@ class TemporalCloudAlpha < Formula
   livecheck do
     url :stable
     regex(/^v?(\d+(?:\.\d+)+)$/i)
-  end
-
-  bottle do
   end
 
   depends_on "go" => :build
