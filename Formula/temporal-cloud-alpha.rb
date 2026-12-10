@@ -2,8 +2,8 @@ class TemporalCloudAlpha < Formula
   desc "Alpha (development) releases of temporalio/cloud-cli"
   homepage "https://github.com/temporalio/cloud-cli-alpha"
 
-  url "https://github.com/temporalio/cloud-cli-alpha/archive/refs/tags/v0.0.3.tar.gz"
-  sha256 "61b9d051f91a8a79fddaeb09fbda2244b28fbb6a96ea30729d364a5487fec146"
+  url "https://github.com/temporalio/cloud-cli-alpha/archive/refs/tags/v0.0.4.tar.gz"
+  sha256 "b4a4f318dc4bbc73483345079702d84e40bd211907a96007f42c27283606d6b8"
   license "MIT"
   head "https://github.com/temporalio/cloud-cli-alpha.git", branch: "main"
 
